@@ -1,0 +1,172 @@
+/* ======= Global Styles ======= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #f5f5f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+  overflow-x: hidden;
+}
+
+/* ======= Container ======= */
+.container {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 40px 50px;
+  max-width: 600px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+  overflow-wrap: break-word;   /* prevents text overflow */
+  word-wrap: break-word;
+  overflow-y: auto;            /* scroll if result text grows too long */
+  max-height: 90vh;            /* prevents page overflow */
+}
+
+.container:hover {
+  transform: translateY(-5px);
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #00e0ff;
+  letter-spacing: 1px;
+}
+
+/* ======= Buttons ======= */
+button {
+  background: #00e0ff;
+  color: #0f2027;
+  border: none;
+  padding: 12px 20px;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 10px 0;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #02c4e0;
+  transform: scale(1.05);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ======= Upload Section ======= */
+.upload-section {
+  margin: 30px 0;
+  background: rgba(255, 255, 255, 0.07);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.upload-section h3 {
+  color: #f5f5f5;
+  margin-bottom: 10px;
+}
+
+input[type="file"] {
+  display: block;
+  margin: 10px auto;
+  color: #ddd;
+  text-align: center;
+}
+
+#uploadBtn {
+  background: #4caf50;
+}
+
+#uploadBtn:hover {
+  background: #43a047;
+}
+
+/* ======= Audio Player ======= */
+#playerSection {
+  margin: 30px 0;
+}
+
+audio {
+  width: 100%;
+  border-radius: 10px;
+  outline: none;
+}
+
+/* ======= Output Section ======= */
+#output {
+  margin-top: 30px;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  border-left: 4px solid #00e0ff;
+  text-align: left;
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+#output h2 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  color: #00e0ff;
+}
+
+#sentiment {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ffffff;
+  word-wrap: break-word;
+  line-height: 1.4;
+}
+
+#confidence {
+  font-size: 1rem;
+  color: #bbb;
+  margin-top: 8px;
+  word-wrap: break-word;
+}
+
+/* ======= Scrollbar Styling ======= */
+.container::-webkit-scrollbar {
+  width: 6px;
+}
+
+.container::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+}
+
+/* ======= Responsive ======= */
+@media (max-width: 600px) {
+  .container {
+    padding: 25px 30px;
+    max-height: 95vh;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  #output {
+    text-align: center;
+  }
+}
